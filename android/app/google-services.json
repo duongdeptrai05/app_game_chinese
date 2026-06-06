@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "42654012416",
+    "firebase_url": "https://chinese-dba48-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "chinese-dba48",
+    "storage_bucket": "chinese-dba48.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:42654012416:android:495c0c881e2185095ef4e5",
+        "android_client_info": {
+          "package_name": "com.example.app_game_chinese"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyvqXRJlCOF1y4e6cPVS2Pacv-APaGWdI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

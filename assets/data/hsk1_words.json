@@ -1,0 +1,1002 @@
+[
+  {
+    "chinese": "爱",
+    "pinyin": "ài",
+    "meaning": "Yêu"
+  },
+  {
+    "chinese": "八",
+    "pinyin": "bā",
+    "meaning": "Tám"
+  },
+  {
+    "chinese": "爸爸",
+    "pinyin": "bàba",
+    "meaning": "Bố"
+  },
+  {
+    "chinese": "杯子",
+    "pinyin": "bēizi",
+    "meaning": "Cái cốc"
+  },
+  {
+    "chinese": "北京",
+    "pinyin": "Běijīng",
+    "meaning": "Bắc Kinh"
+  },
+  {
+    "chinese": "本",
+    "pinyin": "běn",
+    "meaning": "Quyển"
+  },
+  {
+    "chinese": "不",
+    "pinyin": "bù",
+    "meaning": "Không"
+  },
+  {
+    "chinese": "菜",
+    "pinyin": "cài",
+    "meaning": "Món ăn, rau"
+  },
+  {
+    "chinese": "茶",
+    "pinyin": "chá",
+    "meaning": "Trà"
+  },
+  {
+    "chinese": "吃",
+    "pinyin": "chī",
+    "meaning": "Ăn"
+  },
+  {
+    "chinese": "出租车",
+    "pinyin": "chūzūchē",
+    "meaning": "Taxi"
+  },
+  {
+    "chinese": "打电话",
+    "pinyin": "dǎ diànhuà",
+    "meaning": "Gọi điện"
+  },
+  {
+    "chinese": "大",
+    "pinyin": "dà",
+    "meaning": "To, lớn"
+  },
+  {
+    "chinese": "的",
+    "pinyin": "de",
+    "meaning": "Trợ từ"
+  },
+  {
+    "chinese": "点",
+    "pinyin": "diǎn",
+    "meaning": "Giờ, điểm"
+  },
+  {
+    "chinese": "电脑",
+    "pinyin": "diànnǎo",
+    "meaning": "Máy tính"
+  },
+  {
+    "chinese": "电视",
+    "pinyin": "diànshì",
+    "meaning": "Ti vi"
+  },
+  {
+    "chinese": "电影",
+    "pinyin": "diànyǐng",
+    "meaning": "Phim"
+  },
+  {
+    "chinese": "东西",
+    "pinyin": "dōngxi",
+    "meaning": "Đồ vật"
+  },
+  {
+    "chinese": "都",
+    "pinyin": "dōu",
+    "meaning": "Đều"
+  },
+  {
+    "chinese": "读",
+    "pinyin": "dú",
+    "meaning": "Đọc"
+  },
+  {
+    "chinese": "对不起",
+    "pinyin": "duìbuqǐ",
+    "meaning": "Xin lỗi"
+  },
+  {
+    "chinese": "多",
+    "pinyin": "duō",
+    "meaning": "Nhiều"
+  },
+  {
+    "chinese": "多少",
+    "pinyin": "duōshao",
+    "meaning": "Bao nhiêu"
+  },
+  {
+    "chinese": "儿子",
+    "pinyin": "érzi",
+    "meaning": "Con trai"
+  },
+  {
+    "chinese": "二",
+    "pinyin": "èr",
+    "meaning": "Hai"
+  },
+  {
+    "chinese": "饭店",
+    "pinyin": "fàndiàn",
+    "meaning": "Nhà hàng"
+  },
+  {
+    "chinese": "飞机",
+    "pinyin": "fēijī",
+    "meaning": "Máy bay"
+  },
+  {
+    "chinese": "分钟",
+    "pinyin": "fēnzhōng",
+    "meaning": "Phút"
+  },
+  {
+    "chinese": "高兴",
+    "pinyin": "gāoxìng",
+    "meaning": "Vui"
+  },
+  {
+    "chinese": "个",
+    "pinyin": "gè",
+    "meaning": "Lượng từ"
+  },
+  {
+    "chinese": "工作",
+    "pinyin": "gōngzuò",
+    "meaning": "Công việc"
+  },
+  {
+    "chinese": "狗",
+    "pinyin": "gǒu",
+    "meaning": "Chó"
+  },
+  {
+    "chinese": "汉语",
+    "pinyin": "Hànyǔ",
+    "meaning": "Tiếng Trung"
+  },
+  {
+    "chinese": "好",
+    "pinyin": "hǎo",
+    "meaning": "Tốt"
+  },
+  {
+    "chinese": "号",
+    "pinyin": "hào",
+    "meaning": "Số"
+  },
+  {
+    "chinese": "喝",
+    "pinyin": "hē",
+    "meaning": "Uống"
+  },
+  {
+    "chinese": "和",
+    "pinyin": "hé",
+    "meaning": "Và"
+  },
+  {
+    "chinese": "很",
+    "pinyin": "hěn",
+    "meaning": "Rất"
+  },
+  {
+    "chinese": "后面",
+    "pinyin": "hòumiàn",
+    "meaning": "Phía sau"
+  },
+  {
+    "chinese": "回",
+    "pinyin": "huí",
+    "meaning": "Trở về"
+  },
+  {
+    "chinese": "会",
+    "pinyin": "huì",
+    "meaning": "Biết, sẽ"
+  },
+  {
+    "chinese": "几",
+    "pinyin": "jǐ",
+    "meaning": "Mấy"
+  },
+  {
+    "chinese": "家",
+    "pinyin": "jiā",
+    "meaning": "Nhà"
+  },
+  {
+    "chinese": "叫",
+    "pinyin": "jiào",
+    "meaning": "Gọi là"
+  },
+  {
+    "chinese": "今天",
+    "pinyin": "jīntiān",
+    "meaning": "Hôm nay"
+  },
+  {
+    "chinese": "九",
+    "pinyin": "jiǔ",
+    "meaning": "Chín"
+  },
+  {
+    "chinese": "开",
+    "pinyin": "kāi",
+    "meaning": "Mở"
+  },
+  {
+    "chinese": "看",
+    "pinyin": "kàn",
+    "meaning": "Xem, nhìn"
+  },
+  {
+    "chinese": "看见",
+    "pinyin": "kànjiàn",
+    "meaning": "Nhìn thấy"
+  },
+  {
+    "chinese": "块",
+    "pinyin": "kuài",
+    "meaning": "Đồng (tiền)"
+  },
+  {
+    "chinese": "来",
+    "pinyin": "lái",
+    "meaning": "Đến"
+  },
+  {
+    "chinese": "老师",
+    "pinyin": "lǎoshī",
+    "meaning": "Giáo viên"
+  },
+  {
+    "chinese": "了",
+    "pinyin": "le",
+    "meaning": "Trợ từ"
+  },
+  {
+    "chinese": "冷",
+    "pinyin": "lěng",
+    "meaning": "Lạnh"
+  },
+  {
+    "chinese": "里",
+    "pinyin": "lǐ",
+    "meaning": "Bên trong"
+  },
+  {
+    "chinese": "六",
+    "pinyin": "liù",
+    "meaning": "Sáu"
+  },
+  {
+    "chinese": "妈妈",
+    "pinyin": "māma",
+    "meaning": "Mẹ"
+  },
+  {
+    "chinese": "吗",
+    "pinyin": "ma",
+    "meaning": "Trợ từ nghi vấn"
+  },
+  {
+    "chinese": "买",
+    "pinyin": "mǎi",
+    "meaning": "Mua"
+  },
+  {
+    "chinese": "猫",
+    "pinyin": "māo",
+    "meaning": "Mèo"
+  },
+  {
+    "chinese": "没关系",
+    "pinyin": "méiguānxi",
+    "meaning": "Không sao"
+  },
+  {
+    "chinese": "没有",
+    "pinyin": "méiyǒu",
+    "meaning": "Không có"
+  },
+  {
+    "chinese": "米饭",
+    "pinyin": "mǐfàn",
+    "meaning": "Cơm"
+  },
+  {
+    "chinese": "名字",
+    "pinyin": "míngzi",
+    "meaning": "Tên"
+  },
+  {
+    "chinese": "明天",
+    "pinyin": "míngtiān",
+    "meaning": "Ngày mai"
+  },
+  {
+    "chinese": "哪",
+    "pinyin": "nǎ",
+    "meaning": "Nào"
+  },
+  {
+    "chinese": "哪儿",
+    "pinyin": "nǎr",
+    "meaning": "Ở đâu"
+  },
+  {
+    "chinese": "那",
+    "pinyin": "nà",
+    "meaning": "Đó"
+  },
+  {
+    "chinese": "呢",
+    "pinyin": "ne",
+    "meaning": "Trợ từ"
+  },
+  {
+    "chinese": "能",
+    "pinyin": "néng",
+    "meaning": "Có thể"
+  },
+  {
+    "chinese": "你",
+    "pinyin": "nǐ",
+    "meaning": "Bạn"
+  },
+  {
+    "chinese": "年",
+    "pinyin": "nián",
+    "meaning": "Năm"
+  },
+  {
+    "chinese": "女儿",
+    "pinyin": "nǚ'ér",
+    "meaning": "Con gái"
+  },
+  {
+    "chinese": "朋友",
+    "pinyin": "péngyou",
+    "meaning": "Bạn bè"
+  },
+  {
+    "chinese": "漂亮",
+    "pinyin": "piàoliang",
+    "meaning": "Đẹp"
+  },
+  {
+    "chinese": "苹果",
+    "pinyin": "píngguǒ",
+    "meaning": "Táo"
+  },
+  {
+    "chinese": "七",
+    "pinyin": "qī",
+    "meaning": "Bảy"
+  },
+  {
+    "chinese": "钱",
+    "pinyin": "qián",
+    "meaning": "Tiền"
+  },
+  {
+    "chinese": "前面",
+    "pinyin": "qiánmiàn",
+    "meaning": "Phía trước"
+  },
+  {
+    "chinese": "请",
+    "pinyin": "qǐng",
+    "meaning": "Mời"
+  },
+  {
+    "chinese": "去",
+    "pinyin": "qù",
+    "meaning": "Đi"
+  },
+  {
+    "chinese": "热",
+    "pinyin": "rè",
+    "meaning": "Nóng"
+  },
+  {
+    "chinese": "人",
+    "pinyin": "rén",
+    "meaning": "Người"
+  },
+  {
+    "chinese": "认识",
+    "pinyin": "rènshi",
+    "meaning": "Quen biết"
+  },
+  {
+    "chinese": "三",
+    "pinyin": "sān",
+    "meaning": "Ba"
+  },
+  {
+    "chinese": "商店",
+    "pinyin": "shāngdiàn",
+    "meaning": "Cửa hàng"
+  },
+  {
+    "chinese": "上",
+    "pinyin": "shàng",
+    "meaning": "Trên"
+  },
+  {
+    "chinese": "上午",
+    "pinyin": "shàngwǔ",
+    "meaning": "Buổi sáng"
+  },
+  {
+    "chinese": "少",
+    "pinyin": "shǎo",
+    "meaning": "Ít"
+  },
+  {
+    "chinese": "谁",
+    "pinyin": "shéi",
+    "meaning": "Ai"
+  },
+  {
+    "chinese": "什么",
+    "pinyin": "shénme",
+    "meaning": "Cái gì"
+  },
+  {
+    "chinese": "十",
+    "pinyin": "shí",
+    "meaning": "Mười"
+  },
+  {
+    "chinese": "时候",
+    "pinyin": "shíhou",
+    "meaning": "Lúc"
+  },
+  {
+    "chinese": "是",
+    "pinyin": "shì",
+    "meaning": "Là"
+  },
+  {
+    "chinese": "书",
+    "pinyin": "shū",
+    "meaning": "Sách"
+  },
+  {
+    "chinese": "水",
+    "pinyin": "shuǐ",
+    "meaning": "Nước"
+  },
+  {
+    "chinese": "水果",
+    "pinyin": "shuǐguǒ",
+    "meaning": "Trái cây"
+  },
+  {
+    "chinese": "睡觉",
+    "pinyin": "shuìjiào",
+    "meaning": "Ngủ"
+  },
+  {
+    "chinese": "说",
+    "pinyin": "shuō",
+    "meaning": "Nói"
+  },
+  {
+    "chinese": "四",
+    "pinyin": "sì",
+    "meaning": "Bốn"
+  },
+  {
+    "chinese": "岁",
+    "pinyin": "suì",
+    "meaning": "Tuổi"
+  },
+  {
+    "chinese": "他",
+    "pinyin": "tā",
+    "meaning": "Anh ấy"
+  },
+  {
+    "chinese": "她",
+    "pinyin": "tā",
+    "meaning": "Cô ấy"
+  },
+  {
+    "chinese": "太",
+    "pinyin": "tài",
+    "meaning": "Quá"
+  },
+  {
+    "chinese": "天气",
+    "pinyin": "tiānqì",
+    "meaning": "Thời tiết"
+  },
+  {
+    "chinese": "听",
+    "pinyin": "tīng",
+    "meaning": "Nghe"
+  },
+  {
+    "chinese": "同学",
+    "pinyin": "tóngxué",
+    "meaning": "Bạn học"
+  },
+  {
+    "chinese": "喂",
+    "pinyin": "wèi",
+    "meaning": "Alo"
+  },
+  {
+    "chinese": "我",
+    "pinyin": "wǒ",
+    "meaning": "Tôi"
+  },
+  {
+    "chinese": "我们",
+    "pinyin": "wǒmen",
+    "meaning": "Chúng tôi"
+  },
+  {
+    "chinese": "五",
+    "pinyin": "wǔ",
+    "meaning": "Năm"
+  },
+  {
+    "chinese": "喜欢",
+    "pinyin": "xǐhuan",
+    "meaning": "Thích"
+  },
+  {
+    "chinese": "下",
+    "pinyin": "xià",
+    "meaning": "Dưới"
+  },
+  {
+    "chinese": "下午",
+    "pinyin": "xiàwǔ",
+    "meaning": "Buổi chiều"
+  },
+  {
+    "chinese": "下雨",
+    "pinyin": "xiàyǔ",
+    "meaning": "Mưa"
+  },
+  {
+    "chinese": "先生",
+    "pinyin": "xiānsheng",
+    "meaning": "Ông"
+  },
+  {
+    "chinese": "现在",
+    "pinyin": "xiànzài",
+    "meaning": "Bây giờ"
+  },
+  {
+    "chinese": "想",
+    "pinyin": "xiǎng",
+    "meaning": "Muốn"
+  },
+  {
+    "chinese": "小",
+    "pinyin": "xiǎo",
+    "meaning": "Nhỏ"
+  },
+  {
+    "chinese": "小姐",
+    "pinyin": "xiǎojiě",
+    "meaning": "Cô"
+  },
+  {
+    "chinese": "些",
+    "pinyin": "xiē",
+    "meaning": "Một vài"
+  },
+  {
+    "chinese": "写",
+    "pinyin": "xiě",
+    "meaning": "Viết"
+  },
+  {
+    "chinese": "谢谢",
+    "pinyin": "xièxie",
+    "meaning": "Cảm ơn"
+  },
+  {
+    "chinese": "星期",
+    "pinyin": "xīngqī",
+    "meaning": "Tuần"
+  },
+  {
+    "chinese": "学生",
+    "pinyin": "xuésheng",
+    "meaning": "Học sinh"
+  },
+  {
+    "chinese": "学习",
+    "pinyin": "xuéxí",
+    "meaning": "Học"
+  },
+  {
+    "chinese": "学校",
+    "pinyin": "xuéxiào",
+    "meaning": "Trường học"
+  },
+  {
+    "chinese": "一",
+    "pinyin": "yī",
+    "meaning": "Một"
+  },
+  {
+    "chinese": "衣服",
+    "pinyin": "yīfu",
+    "meaning": "Quần áo"
+  },
+  {
+    "chinese": "医生",
+    "pinyin": "yīshēng",
+    "meaning": "Bác sĩ"
+  },
+  {
+    "chinese": "医院",
+    "pinyin": "yīyuàn",
+    "meaning": "Bệnh viện"
+  },
+  {
+    "chinese": "椅子",
+    "pinyin": "yǐzi",
+    "meaning": "Ghế"
+  },
+  {
+    "chinese": "有",
+    "pinyin": "yǒu",
+    "meaning": "Có"
+  },
+  {
+    "chinese": "月",
+    "pinyin": "yuè",
+    "meaning": "Tháng"
+  },
+  {
+    "chinese": "再见",
+    "pinyin": "zàijiàn",
+    "meaning": "Tạm biệt"
+  },
+  {
+    "chinese": "在",
+    "pinyin": "zài",
+    "meaning": "Ở, tại"
+  },
+  {
+    "chinese": "怎么",
+    "pinyin": "zěnme",
+    "meaning": "Như thế nào"
+  },
+  {
+    "chinese": "怎么样",
+    "pinyin": "zěnmeyàng",
+    "meaning": "Thế nào"
+  },
+  {
+    "chinese": "这",
+    "pinyin": "zhè",
+    "meaning": "Này"
+  },
+  {
+    "chinese": "中国",
+    "pinyin": "Zhōngguó",
+    "meaning": "Trung Quốc"
+  },
+  {
+    "chinese": "中午",
+    "pinyin": "zhōngwǔ",
+    "meaning": "Buổi trưa"
+  },
+  {
+    "chinese": "住",
+    "pinyin": "zhù",
+    "meaning": "Sống, ở"
+  },
+  {
+    "chinese": "桌子",
+    "pinyin": "zhuōzi",
+    "meaning": "Bàn"
+  },
+  {
+    "chinese": "字",
+    "pinyin": "zì",
+    "meaning": "Chữ"
+  },
+  {
+    "chinese": "昨天",
+    "pinyin": "zuótiān",
+    "meaning": "Hôm qua"
+  },
+  {
+    "chinese": "老师们",
+    "pinyin": "lǎoshīmen",
+    "meaning": "Các giáo viên"
+  },
+  {
+    "chinese": "学生们",
+    "pinyin": "xuéshengmen",
+    "meaning": "Các học sinh"
+  },
+  {
+    "chinese": "早上",
+    "pinyin": "zǎoshang",
+    "meaning": "Buổi sáng sớm"
+  },
+  {
+    "chinese": "晚上",
+    "pinyin": "wǎnshang",
+    "meaning": "Buổi tối"
+  },
+  {
+    "chinese": "中学",
+    "pinyin": "zhōngxué",
+    "meaning": "Trung học"
+  },
+  {
+    "chinese": "大学",
+    "pinyin": "dàxué",
+    "meaning": "Đại học"
+  },
+  {
+    "chinese": "图书馆",
+    "pinyin": "túshūguǎn",
+    "meaning": "Thư viện"
+  },
+  {
+    "chinese": "火车",
+    "pinyin": "huǒchē",
+    "meaning": "Tàu hỏa"
+  },
+  {
+    "chinese": "汽车",
+    "pinyin": "qìchē",
+    "meaning": "Ô tô"
+  },
+  {
+    "chinese": "门",
+    "pinyin": "mén",
+    "meaning": "Cửa"
+  },
+  {
+    "chinese": "窗户",
+    "pinyin": "chuānghu",
+    "meaning": "Cửa sổ"
+  },
+  {
+    "chinese": "房间",
+    "pinyin": "fángjiān",
+    "meaning": "Căn phòng"
+  },
+  {
+    "chinese": "桌",
+    "pinyin": "zhuō",
+    "meaning": "Bàn"
+  },
+  {
+    "chinese": "笔",
+    "pinyin": "bǐ",
+    "meaning": "Bút"
+  },
+  {
+    "chinese": "铅笔",
+    "pinyin": "qiānbǐ",
+    "meaning": "Bút chì"
+  },
+  {
+    "chinese": "手机",
+    "pinyin": "shǒujī",
+    "meaning": "Điện thoại"
+  },
+  {
+    "chinese": "银行",
+    "pinyin": "yínháng",
+    "meaning": "Ngân hàng"
+  },
+  {
+    "chinese": "邮局",
+    "pinyin": "yóujú",
+    "meaning": "Bưu điện"
+  },
+  {
+    "chinese": "市场",
+    "pinyin": "shìchǎng",
+    "meaning": "Chợ"
+  },
+  {
+    "chinese": "东西南北",
+    "pinyin": "dōng xī nán běi",
+    "meaning": "Đông tây nam bắc"
+  },
+  {
+    "chinese": "东",
+    "pinyin": "dōng",
+    "meaning": "Đông"
+  },
+  {
+    "chinese": "西",
+    "pinyin": "xī",
+    "meaning": "Tây"
+  },
+  {
+    "chinese": "南",
+    "pinyin": "nán",
+    "meaning": "Nam"
+  },
+  {
+    "chinese": "北",
+    "pinyin": "běi",
+    "meaning": "Bắc"
+  },
+  {
+    "chinese": "快乐",
+    "pinyin": "kuàilè",
+    "meaning": "Vui vẻ"
+  },
+  {
+    "chinese": "帮助",
+    "pinyin": "bāngzhù",
+    "meaning": "Giúp đỡ"
+  },
+  {
+    "chinese": "开始",
+    "pinyin": "kāishǐ",
+    "meaning": "Bắt đầu"
+  },
+  {
+    "chinese": "结束",
+    "pinyin": "jiéshù",
+    "meaning": "Kết thúc"
+  },
+  {
+    "chinese": "准备",
+    "pinyin": "zhǔnbèi",
+    "meaning": "Chuẩn bị"
+  },
+  {
+    "chinese": "知道",
+    "pinyin": "zhīdào",
+    "meaning": "Biết"
+  },
+  {
+    "chinese": "觉得",
+    "pinyin": "juéde",
+    "meaning": "Cảm thấy"
+  },
+  {
+    "chinese": "告诉",
+    "pinyin": "gàosu",
+    "meaning": "Nói cho biết"
+  },
+  {
+    "chinese": "问",
+    "pinyin": "wèn",
+    "meaning": "Hỏi"
+  },
+  {
+    "chinese": "回答",
+    "pinyin": "huídá",
+    "meaning": "Trả lời"
+  },
+  {
+    "chinese": "走",
+    "pinyin": "zǒu",
+    "meaning": "Đi bộ"
+  },
+  {
+    "chinese": "跑",
+    "pinyin": "pǎo",
+    "meaning": "Chạy"
+  },
+  {
+    "chinese": "坐",
+    "pinyin": "zuò",
+    "meaning": "Ngồi"
+  },
+  {
+    "chinese": "站",
+    "pinyin": "zhàn",
+    "meaning": "Đứng"
+  },
+  {
+    "chinese": "打开",
+    "pinyin": "dǎkāi",
+    "meaning": "Mở ra"
+  },
+  {
+    "chinese": "关闭",
+    "pinyin": "guānbì",
+    "meaning": "Đóng lại"
+  },
+  {
+    "chinese": "帮助",
+    "pinyin": "bāngzhù",
+    "meaning": "Giúp đỡ"
+  },
+  {
+    "chinese": "唱歌",
+    "pinyin": "chànggē",
+    "meaning": "Hát"
+  },
+  {
+    "chinese": "跳舞",
+    "pinyin": "tiàowǔ",
+    "meaning": "Nhảy múa"
+  },
+  {
+    "chinese": "运动",
+    "pinyin": "yùndòng",
+    "meaning": "Thể thao"
+  },
+  {
+    "chinese": "游泳",
+    "pinyin": "yóuyǒng",
+    "meaning": "Bơi"
+  },
+  {
+    "chinese": "足球",
+    "pinyin": "zúqiú",
+    "meaning": "Bóng đá"
+  },
+  {
+    "chinese": "篮球",
+    "pinyin": "lánqiú",
+    "meaning": "Bóng rổ"
+  },
+  {
+    "chinese": "朋友们",
+    "pinyin": "péngyoumen",
+    "meaning": "Các bạn"
+  },
+  {
+    "chinese": "家庭",
+    "pinyin": "jiātíng",
+    "meaning": "Gia đình"
+  },
+  {
+    "chinese": "哥哥",
+    "pinyin": "gēge",
+    "meaning": "Anh trai"
+  },
+  {
+    "chinese": "姐姐",
+    "pinyin": "jiějie",
+    "meaning": "Chị gái"
+  },
+  {
+    "chinese": "弟弟",
+    "pinyin": "dìdi",
+    "meaning": "Em trai"
+  },
+  {
+    "chinese": "妹妹",
+    "pinyin": "mèimei",
+    "meaning": "Em gái"
+  },
+  {
+    "chinese": "孩子",
+    "pinyin": "háizi",
+    "meaning": "Đứa trẻ"
+  }
+]
