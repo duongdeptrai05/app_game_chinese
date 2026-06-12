@@ -34,6 +34,14 @@ class StoreCatalog {
           words: HskData.levelWords['HSK 3']!,
         ),
         BookItem(
+          id: 'hsk4',
+          title: 'HSK 4 - Nâng cao',
+          description: '600 từ vựng HSK 4',
+          price: 0,
+          level: 'HSK 4',
+          words: HskData.levelWords['HSK 4']!,
+        ),
+        BookItem(
           id: 'comic_daily',
           title: 'Truyện tranh giao tiếp',
           description: 'Học từ qua hội thoại đời sống hàng ngày.',
