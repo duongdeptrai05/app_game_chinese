@@ -1,6 +1,10 @@
 # app_game_chinese
+ngày 7/6/2026
+ok một dự án đầu tay với kiến thức bằng không về FW flutter kết nối với Firebase
+hiện tại đây là phiên bản vẫn còn những lỗi vặt tuy có thể lưu trữ thông tin người dùng và từ vựng voà cơ sở dũ liệu, nhưng rõ ràng đó là không đủ để một cái app hoàn thiện 
+tải và trải nhiệm nhé :)))
+cảm ơn             -------Dương--------
 
-A new Flutter project.
 
 ## Getting Started
 
